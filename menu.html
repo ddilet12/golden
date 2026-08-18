@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Меню — GOLDEN Restaurant</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="GOLDEN — на главную">
+      <svg class="logo__ring" viewBox="0 0 100 100" width="56" height="56" aria-hidden="true">
+        <circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="50" cy="50" r="41" fill="none" stroke="currentColor" stroke-width="0.6"/>
+        <path id="logoCircleTop2" d="M 20,50 A 30,30 0 0 1 80,50" fill="none"/>
+        <path id="logoCircleBottom2" d="M 80,55 A 30,30 0 0 1 20,55" fill="none"/>
+        <text font-size="7.2" letter-spacing="1.5" fill="currentColor" font-family="'Cormorant Garamond', serif">
+          <textPath href="#logoCircleTop2" startOffset="50%" text-anchor="middle">GOLDEN</textPath>
+        </text>
+        <text font-size="5" letter-spacing="2" fill="currentColor" font-family="'Montserrat', sans-serif">
+          <textPath href="#logoCircleBottom2" startOffset="50%" text-anchor="middle">RESTAURANT</textPath>
+        </text>
+        <g transform="translate(50,48)" stroke="currentColor" stroke-width="1" fill="none" stroke-linecap="round">
+          <line x1="-7" y1="-8" x2="-7" y2="8"/>
+          <line x1="-9" y1="-8" x2="-9" y2="-2"/>
+          <line x1="-5" y1="-8" x2="-5" y2="-2"/>
+          <path d="M -9,-2 Q -7,0 -5,-2"/>
+          <line x1="7" y1="-8" x2="7" y2="8"/>
+          <path d="M 5,-8 Q 5,-3 7,-2 Q 9,-3 9,-8"/>
+        </g>
+      </svg>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="index.html#hero" class="nav__link">ГЛАВНАЯ</a>
+      <a href="menu.html" class="nav__link is-active">МЕНЮ</a>
+      <a href="index.html#delivery" class="nav__link">ДОСТАВКА</a>
+      <a href="index.html#about" class="nav__link">О НАС</a>
+      <a href="index.html#reviews" class="nav__link">ОТЗЫВЫ</a>
+      <a href="index.html#contacts" class="nav__link">КОНТАКТЫ</a>
+    </nav>
+
+    <a href="tel:+77067303000" class="btn btn--gold header__cta">+7 706 730 30 00</a>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main class="menu-page">
+  <section class="menu-hero">
+    <div class="container">
+      <h1>МЕНЮ</h1>
+      <p>Более сотни блюд на любой вкус — от азиатской кухни до европейской классики</p>
+    </div>
+  </section>
+
+  <section class="menu-list">
+    <div class="container">
+
+      <div class="menu-category">
+        <h2>Салаты</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Салат Golden</span><i></i><span class="price">2 800 ₸</span></div>
+            <p>Микс салата, овощи гриль, авокадо, фирменная заправка</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Цезарь с креветками</span><i></i><span class="price">3 200 ₸</span></div>
+            <p>Романо, пармезан, гренки, соус цезарь, тигровые креветки</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Овощной свежий</span><i></i><span class="price">2 200 ₸</span></div>
+            <p>Сезонные овощи, зелень, лимонная заправка</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h2>Азиатская кухня</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Лапша WOK с овощами</span><i></i><span class="price">2 900 ₸</span></div>
+            <p>Пшеничная лапша, овощи, соевый соус, кунжут</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Том Ям с креветками</span><i></i><span class="price">3 600 ₸</span></div>
+            <p>Острый суп на кокосовом молоке, морепродукты, лемонграсс</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Рис с курицей терияки</span><i></i><span class="price">2 700 ₸</span></div>
+            <p>Рис, курица в соусе терияки, овощи, кунжут</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h2>Горячие блюда</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Стейк рибай</span><i></i><span class="price">6 900 ₸</span></div>
+            <p>Мраморная говядина, овощи гриль, соус на выбор</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Паэлья с морепродуктами</span><i></i><span class="price">4 500 ₸</span></div>
+            <p>Рис, креветки, мидии, кальмар, шафран</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Утиная грудка</span><i></i><span class="price">5 200 ₸</span></div>
+            <p>Апельсиновый соус, картофельное пюре, сезонные овощи</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h2>Напитки</h2>
+        <div class="menu-items">
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Морс домашний</span><i></i><span class="price">1 200 ₸</span></div>
+            <p>Клюква, брусника, мята</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Свежевыжатый сок</span><i></i><span class="price">1 500 ₸</span></div>
+            <p>Апельсин / яблоко / морковь</p>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item__name"><span>Чай (чайник)</span><i></i><span class="price">1 800 ₸</span></div>
+            <p>Чёрный / зелёный / травяной / фруктовый</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="menu-cta">
+    <div class="container">
+      <h2>Готовы попробовать?</h2>
+      <p>Забронируйте стол прямо сейчас, и мы подготовим для вас лучший столик</p>
+      <button class="btn btn--gold" data-open-book type="button">ЗАБРОНИРОВАТЬ СТОЛ</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__bottom">
+    <p>© 2024 Golden Restaurant. Все права защищены.</p>
+  </div>
+</footer>
+
+<div class="modal" id="bookModal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+    <button class="modal__close" data-close aria-label="Закрыть">&times;</button>
+    <h3 id="bookModalTitle">Забронировать стол</h3>
+    <p class="modal__hint">Оставьте заявку — мы свяжемся с вами для подтверждения бронирования.</p>
+    <form id="bookForm" class="modal__form">
+      <label>Ваше имя
+        <input type="text" name="name" required placeholder="Имя">
+      </label>
+      <label>Телефон
+        <input type="tel" name="phone" required placeholder="+7 ___ ___ __ __">
+      </label>
+      <label>Количество гостей
+        <input type="number" name="guests" min="1" max="30" value="2" required>
+      </label>
+      <label>Дата и время
+        <input type="datetime-local" name="datetime" required>
+      </label>
+      <button type="submit" class="btn btn--gold modal__submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
