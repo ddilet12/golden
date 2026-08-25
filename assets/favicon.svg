@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#12291d"/><text x="16" y="22" font-family="Georgia,serif" font-size="16" fill="#cda05e" text-anchor="middle">G</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="50" fill="#E10600"/>
+  <g fill="#fff">
+    <path d="M20 60 L32 40 L40 52 L50 32 L60 52 L68 40 L80 60 Z" opacity="0.95"/>
+    <rect x="18" y="60" width="64" height="4" rx="2"/>
+  </g>
+  <text x="50" y="78" font-family="Arial, sans-serif" font-weight="800" font-size="11" fill="#fff" text-anchor="middle" letter-spacing="0.5">KETTIK</text>
+</svg>

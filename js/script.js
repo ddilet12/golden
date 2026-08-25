@@ -1,141 +1,240 @@
-(() => {
+(function () {
   'use strict';
 
-  /* ---------- Header shrink on scroll ---------- */
-  const header = document.getElementById('header');
-  const onScroll = () => {
-    header.style.height = window.scrollY > 40 ? '72px' : '';
-  };
+  /* ---------- Sticky header + scroll progress ---------- */
+  var header = document.getElementById('header');
+  var progress = document.getElementById('scrollProgress');
+
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    if (header) header.classList.toggle('is-scrolled', y > 40);
+    if (progress) {
+      var h = document.documentElement;
+      var max = h.scrollHeight - h.clientHeight;
+      progress.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+    }
+  }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Mobile nav ---------- */
-  const burger = document.getElementById('burger');
-  const nav = document.getElementById('nav');
-  burger.addEventListener('click', () => {
-    const open = nav.classList.toggle('is-open');
-    burger.classList.toggle('is-open', open);
-    burger.setAttribute('aria-expanded', String(open));
-  });
-  nav.querySelectorAll('.nav__link').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('is-open');
-      burger.classList.remove('is-open');
-      burger.setAttribute('aria-expanded', 'false');
+  /* ---------- Mobile menu ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  if (burger && nav) {
+    burger.addEventListener('click', function () {
+      burger.classList.toggle('is-open');
+      nav.classList.toggle('is-open');
     });
-  });
-
-  /* ---------- Active nav link on scroll ---------- */
-  const sections = ['hero', 'menu', 'delivery', 'about', 'reviews', 'contacts']
-    .map(id => document.getElementById(id))
-    .filter(Boolean);
-  const navLinks = Array.from(nav.querySelectorAll('.nav__link'));
-
-  const setActive = () => {
-    const pos = window.scrollY + window.innerHeight * 0.35;
-    let current = sections[0];
-    for (const sec of sections) {
-      if (sec.offsetTop <= pos) current = sec;
-    }
-    navLinks.forEach(link => {
-      link.classList.toggle('is-active', link.getAttribute('href') === `#${current.id}`);
-    });
-  };
-  window.addEventListener('scroll', setActive, { passive: true });
-  setActive();
-
-  /* ---------- Reveal on scroll ---------- */
-  const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        io.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-  revealEls.forEach(el => io.observe(el));
-
-  /* ---------- Generic horizontal-scroll carousel (hits gallery) ---------- */
-  const setupTrackCarousel = (trackId, prevId, nextId) => {
-    const track = document.getElementById(trackId);
-    const prev = document.getElementById(prevId);
-    const next = document.getElementById(nextId);
-    if (!track || !prev || !next) return;
-    const step = () => (track.firstElementChild ? track.firstElementChild.getBoundingClientRect().width + 22 : 260);
-    prev.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
-    next.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
-  };
-  setupTrackCarousel('hitsTrack', 'hitsPrev', 'hitsNext');
-
-  /* ---------- Reviews carousel ---------- */
-  const reviewsTrack = document.getElementById('reviewsTrack');
-  const reviewsPrev = document.getElementById('reviewsPrev');
-  const reviewsNext = document.getElementById('reviewsNext');
-  if (reviewsTrack && reviewsPrev && reviewsNext) {
-    const cards = Array.from(reviewsTrack.children);
-    let activeIndex = 0;
-
-    const applyMobileMode = () => window.matchMedia('(max-width: 900px)').matches;
-
-    const renderMobile = () => {
-      cards.forEach((card, i) => {
-        card.style.display = i === activeIndex ? '' : 'none';
+    nav.querySelectorAll('.nav__link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        burger.classList.remove('is-open');
+        nav.classList.remove('is-open');
       });
-    };
-    const renderDesktop = () => {
-      cards.forEach(card => { card.style.display = ''; });
-    };
-
-    const render = () => {
-      if (applyMobileMode()) renderMobile(); else renderDesktop();
-    };
-
-    reviewsPrev.addEventListener('click', () => {
-      activeIndex = (activeIndex - 1 + cards.length) % cards.length;
-      render();
     });
-    reviewsNext.addEventListener('click', () => {
-      activeIndex = (activeIndex + 1) % cards.length;
-      render();
-    });
-    window.addEventListener('resize', render);
-    render();
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('is-visible'); });
   }
 
   /* ---------- Booking modal ---------- */
-  const modal = document.getElementById('bookModal');
-  if (modal) {
-    const openModal = () => {
-      modal.classList.add('is-open');
-      modal.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-    };
-    const closeModal = () => {
-      modal.classList.remove('is-open');
-      modal.setAttribute('aria-hidden', 'true');
-      document.body.style.overflow = '';
-    };
-    document.querySelectorAll('[data-open-book]').forEach(btn => btn.addEventListener('click', openModal));
-    modal.querySelectorAll('[data-close]').forEach(el => el.addEventListener('click', closeModal));
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
-    });
+  var overlay = document.getElementById('modalOverlay');
+  var modalClose = document.getElementById('modalClose');
+  var openTriggers = document.querySelectorAll('[data-open-modal]');
+  var bookingForm = document.getElementById('bookingForm');
+  var formSuccess = document.getElementById('formSuccess');
 
-    const bookForm = document.getElementById('bookForm');
-    bookForm.addEventListener('submit', (e) => {
+  function openModal(tourName) {
+    if (!overlay) return;
+    overlay.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+    if (tourName) {
+      var select = document.getElementById('bTour');
+      if (select) {
+        for (var i = 0; i < select.options.length; i++) {
+          if (select.options[i].text === tourName) { select.selectedIndex = i; break; }
+        }
+      }
+    }
+  }
+  function closeModal() {
+    if (!overlay) return;
+    overlay.classList.remove('is-open');
+    document.body.style.overflow = '';
+    if (bookingForm) {
+      bookingForm.classList.remove('is-hidden');
+      bookingForm.reset();
+    }
+    if (formSuccess) formSuccess.classList.remove('is-visible');
+  }
+
+  openTriggers.forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
       e.preventDefault();
-      const data = new FormData(bookForm);
-      const name = data.get('name');
-      const phone = data.get('phone');
-      const guests = data.get('guests');
-      const datetime = data.get('datetime');
-
-      const message = `Здравствуйте! Хочу забронировать стол в Golden.\nИмя: ${name}\nТелефон: ${phone}\nГостей: ${guests}\nДата и время: ${datetime}`;
-      const waUrl = `https://wa.me/77067303000?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, '_blank', 'noopener');
-      closeModal();
-      bookForm.reset();
+      var card = btn.closest('.tour-card');
+      var tourName = card ? card.querySelector('h3') : null;
+      openModal(tourName ? tourName.textContent.trim() : null);
+    });
+  });
+  if (modalClose) modalClose.addEventListener('click', closeModal);
+  if (overlay) {
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeModal();
     });
   }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var data = new FormData(bookingForm);
+      var name = (data.get('name') || '').toString().trim();
+      var phone = (data.get('phone') || '').toString().trim();
+      var tour = (data.get('tour') || '').toString().trim();
+      var date = (data.get('date') || '').toString().trim();
+      var people = (data.get('people') || '').toString().trim();
+      var comment = (data.get('comment') || '').toString().trim();
+
+      var lines = [
+        'Здравствуйте! Хочу забронировать тур.',
+        'Имя: ' + name,
+        'Телефон: ' + phone,
+        'Тур: ' + tour
+      ];
+      if (date) lines.push('Дата: ' + date);
+      if (people) lines.push('Количество человек: ' + people);
+      if (comment) lines.push('Комментарий: ' + comment);
+
+      var message = encodeURIComponent(lines.join('\n'));
+      var waUrl = 'https://wa.me/77010121940?text=' + message;
+
+      bookingForm.classList.add('is-hidden');
+      if (formSuccess) formSuccess.classList.add('is-visible');
+
+      window.open(waUrl, '_blank', 'noopener');
+
+      setTimeout(closeModal, 2600);
+    });
+  }
+
+  /* ---------- Gallery carousel ---------- */
+  var galleryTrack = document.getElementById('galleryTrack');
+  var galleryPrev = document.getElementById('galleryPrev');
+  var galleryNext = document.getElementById('galleryNext');
+  if (galleryTrack && galleryPrev && galleryNext) {
+    var scrollAmount = function () {
+      var item = galleryTrack.querySelector('.gallery-item');
+      return item ? item.offsetWidth + 18 : 280;
+    };
+    galleryPrev.addEventListener('click', function () {
+      galleryTrack.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
+    });
+    galleryNext.addEventListener('click', function () {
+      galleryTrack.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+    });
+  }
+
+  /* ---------- Lightbox ---------- */
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lightboxClose = document.getElementById('lightboxClose');
+  var lightboxPrev = document.getElementById('lightboxPrev');
+  var lightboxNext = document.getElementById('lightboxNext');
+  var lightboxItems = Array.prototype.slice.call(document.querySelectorAll('[data-lightbox]'));
+  var currentLightboxIndex = 0;
+
+  function showLightbox(index) {
+    if (!lightboxItems.length || !lightbox || !lightboxImg) return;
+    currentLightboxIndex = (index + lightboxItems.length) % lightboxItems.length;
+    var el = lightboxItems[currentLightboxIndex];
+    var src = el.getAttribute('data-full') || el.querySelector('img').src;
+    var alt = el.querySelector('img') ? el.querySelector('img').alt : '';
+    lightboxImg.src = src;
+    lightboxImg.alt = alt;
+    lightbox.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('is-open');
+    document.body.style.overflow = '';
+  }
+  lightboxItems.forEach(function (el, i) {
+    el.addEventListener('click', function () { showLightbox(i); });
+  });
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightboxPrev) lightboxPrev.addEventListener('click', function () { showLightbox(currentLightboxIndex - 1); });
+  if (lightboxNext) lightboxNext.addEventListener('click', function () { showLightbox(currentLightboxIndex + 1); });
+  if (lightbox) {
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (!lightbox || !lightbox.classList.contains('is-open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') showLightbox(currentLightboxIndex - 1);
+    if (e.key === 'ArrowRight') showLightbox(currentLightboxIndex + 1);
+  });
+
+  /* ---------- Reviews slider ---------- */
+  var reviewCards = document.querySelectorAll('[data-review]');
+  var reviewDots = document.querySelectorAll('[data-dot]');
+  var reviewIndex = 0;
+  var reviewTimer;
+
+  function showReview(index) {
+    if (!reviewCards.length) return;
+    reviewIndex = (index + reviewCards.length) % reviewCards.length;
+    reviewCards.forEach(function (card, i) {
+      card.style.display = i === reviewIndex ? 'block' : 'none';
+    });
+    reviewDots.forEach(function (dot, i) {
+      dot.classList.toggle('active', i === reviewIndex);
+    });
+  }
+  reviewDots.forEach(function (dot, i) {
+    dot.addEventListener('click', function () {
+      showReview(i);
+      resetReviewTimer();
+    });
+  });
+  function resetReviewTimer() {
+    clearInterval(reviewTimer);
+    reviewTimer = setInterval(function () { showReview(reviewIndex + 1); }, 6000);
+  }
+  if (reviewCards.length) resetReviewTimer();
+
+  /* ---------- Tours filter (tours.html) ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var tourCards = document.querySelectorAll('#toursGrid .tour-card');
+  if (filterBtns.length && tourCards.length) {
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var filter = btn.getAttribute('data-filter');
+        tourCards.forEach(function (card) {
+          var cats = (card.getAttribute('data-cat') || '').split(' ');
+          var show = filter === 'all' || cats.indexOf(filter) !== -1;
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    });
+  }
+
 })();
