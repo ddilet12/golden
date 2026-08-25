@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Все туры по Мангистау | Kettik Mangystau</title>
+<meta name="description" content="Каталог туров Kettik Mangystau: джип-туры, Safari, Laguna Fest, однодневные и многодневные экспедиции по Мангистау. Выезд из Актау, гиды на 3 языках.">
+<link rel="canonical" href="https://kettikmangystau.example/tours.html">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kettik Mangystau">
+<meta property="og:title" content="Все туры по Мангистау | Kettik Mangystau">
+<meta property="og:description" content="Джип-туры, Safari, Laguna Fest, однодневные и многодневные туры по Мангистау.">
+<meta property="og:image" content="assets/images/hero-cliff.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital@1&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo" aria-label="Kettik Mangystau — на главную">
+      <span class="logo__badge">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M20 62 L33 40 L42 54 L50 32 L58 54 L67 40 L80 62 Z" fill="#fff"/>
+          <rect x="18" y="62" width="64" height="4" rx="2" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="logo__text"><b>KETTIK</b><span>MANGYSTAU</span></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="index.html#hero" class="nav__link">ГЛАВНАЯ</a>
+      <a href="tours.html" class="nav__link is-active">ТУРЫ</a>
+      <a href="index.html#destinations" class="nav__link">НАПРАВЛЕНИЯ</a>
+      <a href="index.html#reviews" class="nav__link">ОТЗЫВЫ</a>
+      <a href="index.html#about" class="nav__link">О НАС</a>
+      <a href="index.html#contacts" class="nav__link">КОНТАКТЫ</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="social-mini hidden-mobile" href="https://wa.me/77010121940" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+      </a>
+      <a class="social-mini hidden-mobile" href="https://t.me/kettik_mangystau" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 20c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.4-.9.4l.3-4.7L18 8.1c.4-.4-.1-.6-.6-.2L7 14.6l-4.6-1.4c-1-.3-1-1 .2-1.5L20.5 3.4c.8-.3 1.6.2 1.4.9z"/></svg>
+      </a>
+      <a class="social-mini hidden-mobile" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+      </a>
+      <button class="btn btn-primary" data-open-modal><span>ЗАБРОНИРОВАТЬ ТУР</span></button>
+      <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero__bg"><img src="assets/images/canyon-1.jpg" alt="Каньоны Мангистау" fetchpriority="high"></div>
+  <div class="container page-hero__inner">
+    <div class="breadcrumb"><a href="index.html">Главная</a><span class="sep">/</span><span>Туры</span></div>
+    <h1>Туры по Мангистау</h1>
+  </div>
+</section>
+
+<!-- FILTERS + GRID -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">Все</button>
+      <button class="filter-btn" data-filter="jeep">Джип-туры</button>
+      <button class="filter-btn" data-filter="safari">Safari</button>
+      <button class="filter-btn" data-filter="laguna">Laguna Fest</button>
+      <button class="filter-btn" data-filter="day">Однодневные</button>
+      <button class="filter-btn" data-filter="multi">Многодневные</button>
+    </div>
+
+    <div class="tours-full-grid" id="toursGrid">
+
+      <article class="tour-card tour-card--full" data-cat="jeep day">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">ХИТ</span>
+          <img src="assets/images/jeep-1.jpg" alt="Джип-туры по Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Джип-туры по Мангистау</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>1 день</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>до 6 чел</span>
+          </div>
+          <p>Незабываемые приключения по самым красивым местам Мангистау на внедорожниках с опытным гидом.</p>
+          <div class="tour-card__includes"><span>Гид</span><span>Обед</span><span>Трансфер</span></div>
+          <div class="tour-card__price">от <b class="red">35 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+      <article class="tour-card tour-card--full" data-cat="jeep day">
+        <div class="tour-card__media">
+          <img src="assets/images/canyon-1.jpg" alt="Туры по Мангистау — каньоны" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Туры по Мангистау</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>1 день</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>до 8 чел</span>
+          </div>
+          <p>Лучшие маршруты и локации: каньоны, скалы и природные достопримечательности края за один день.</p>
+          <div class="tour-card__includes"><span>Гид</span><span>Вода</span></div>
+          <div class="tour-card__price">от <b>20 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+      <article class="tour-card tour-card--full" data-cat="laguna day">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">LITE</span>
+          <img src="assets/images/beach-1.jpg" alt="Laguna Fest Lite" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest Lite</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>1 день</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>компания</span>
+          </div>
+          <p>Облегченная версия фестиваля на побережье Каспия: музыка, закат и лучшая компания.</p>
+          <div class="tour-card__includes"><span>Трансфер</span><span>Локация</span></div>
+          <div class="tour-card__price">от <b>25 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+      <article class="tour-card tour-card--full" data-cat="laguna multi">
+        <div class="tour-card__media">
+          <img src="assets/images/sunset-1.jpg" alt="Laguna Fest" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>2 дня / 1 ночь</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>группа</span>
+          </div>
+          <p>Полная программа фестиваля с ночевкой, музыкой и развлечениями на берегу Каспийского моря.</p>
+          <div class="tour-card__includes"><span>Ночевка</span><span>Питание</span><span>Программа</span></div>
+          <div class="tour-card__price">от <b>45 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+      <article class="tour-card tour-card--full" data-cat="safari day">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">SAFARI</span>
+          <img src="assets/images/safari-1.jpg" alt="Safari Tour Mangystau" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Safari Tour Mangystau</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>1 день</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>до 6 чел</span>
+          </div>
+          <p>Экстремальное сафари по диким местам Мангистау — адреналин и потрясающие виды.</p>
+          <div class="tour-card__includes"><span>Гид</span><span>Снаряжение</span></div>
+          <div class="tour-card__price">от <b>40 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+      <article class="tour-card tour-card--full" data-cat="jeep multi">
+        <div class="tour-card__media">
+          <img src="assets/images/rocks-1.jpg" alt="Бозжыра — многодневный тур" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Бозжыра — экспедиция</h3>
+          <div class="tour-card__meta">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>3 дня / 2 ночи</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/></svg>малая группа</span>
+          </div>
+          <p>Многодневная экспедиция к меловым горам Бозжыра с ночевками в палатках под звездным небом.</p>
+          <div class="tour-card__includes"><span>Ночевка</span><span>Питание</span><span>Гид</span></div>
+          <div class="tour-card__price">от <b>85 000 ₸</b></div>
+          <button class="btn btn-outline" data-open-modal><span>ПОДРОБНЕЕ</span></button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <span class="logo__badge" style="width:44px;height:44px;">
+            <svg viewBox="0 0 100 100" fill="none" width="28" height="28">
+              <path d="M20 62 L33 40 L42 54 L50 32 L58 54 L67 40 L80 62 Z" fill="#fff"/>
+              <rect x="18" y="62" width="64" height="4" rx="2" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="logo__text"><b>KETTIK</b><span>MANGYSTAU</span></span>
+        </a>
+        <p>Туры по Мангистау из Актау. Джип-туры, Safari, Laguna Fest и лучшие природные достопримечательности края.</p>
+        <div class="footer__social">
+          <a class="social-mini" href="https://wa.me/77010121940" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+          </a>
+          <a class="social-mini" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+          </a>
+          <a class="social-mini" href="https://t.me/kettik_mangystau" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 20c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.4-.9.4l.3-4.7L18 8.1c.4-.4-.1-.6-.6-.2L7 14.6l-4.6-1.4c-1-.3-1-1 .2-1.5L20.5 3.4c.8-.3 1.6.2 1.4.9z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Навигация</h4>
+        <a href="index.html#hero">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="index.html#destinations">Направления</a>
+        <a href="index.html#reviews">Отзывы</a>
+        <a href="index.html#about">О нас</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+77010121940">+7 701 012 1940</a>
+        <a href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">@kettik_mangystau</a>
+        <a href="index.html#contacts">Актау, Казахстан</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Kettik Mangystau. Все права защищены.</p>
+      <p>Сделано с <span class="heart">♥</span> в Мангистау.</p>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/77010121940?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20о%20турах%20по%20Мангистау." target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+  <span>Забронировать тур</span>
+</a>
+
+<!-- BOOKING MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal__close" id="modalClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <form class="booking-form" id="bookingForm">
+      <h3>Забронировать тур</h3>
+      <p class="modal-sub">Заполните форму — мы свяжемся с вами в WhatsApp.</p>
+      <div class="form-group">
+        <label for="bName">Имя</label>
+        <input type="text" id="bName" name="name" required placeholder="Ваше имя">
+      </div>
+      <div class="form-group">
+        <label for="bPhone">Телефон</label>
+        <input type="tel" id="bPhone" name="phone" required placeholder="+7 700 000 0000">
+      </div>
+      <div class="form-group">
+        <label for="bTour">Выберите тур</label>
+        <select id="bTour" name="tour">
+          <option>Джип-туры по Мангистау</option>
+          <option>Туры по Мангистау</option>
+          <option>Laguna Fest Lite</option>
+          <option>Laguna Fest</option>
+          <option>Safari Tour Mangystau</option>
+          <option>Бозжыра — экспедиция</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bDate">Дата</label>
+          <input type="date" id="bDate" name="date">
+        </div>
+        <div class="form-group">
+          <label for="bPeople">Кол-во человек</label>
+          <input type="number" id="bPeople" name="people" min="1" value="2">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="bComment">Комментарий</label>
+        <textarea id="bComment" name="comment" placeholder="Дополнительные пожелания"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary"><span>ОТПРАВИТЬ ЗАЯВКУ</span></button>
+    </form>
+    <div class="form-success" id="formSuccess">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+      <h4>Заявка отправлена!</h4>
+      <p>Спасибо! Мы получили вашу заявку. Скоро свяжемся с вами.</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

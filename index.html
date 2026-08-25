@@ -3,347 +3,724 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GOLDEN — ресторан, где встречаются кухни мира</title>
-<meta name="description" content="Golden Restaurant — г. Жанаозен, 5-54/1. Ежедневно 08:00–00:00.">
+<title>Туры по Мангистау | Kettik Mangystau</title>
+<meta name="description" content="Туры по Мангистау из Актау. Джип-туры, Safari, Laguna Fest, Бозжыра и лучшие природные достопримечательности Мангистау. Забронируйте путешествие с Kettik Mangystau.">
+<link rel="canonical" href="https://kettikmangystau.example/">
+<meta name="robots" content="index, follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kettik Mangystau">
+<meta property="og:title" content="Туры по Мангистау | Kettik Mangystau">
+<meta property="og:description" content="Джип-туры, Safari, Laguna Fest, Бозжыра и лучшие природные достопримечательности Мангистау. Гиды на 3 языках, выезд из Актау каждый день.">
+<meta property="og:image" content="assets/images/hero-cliff.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital@1&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TravelAgency",
+  "name": "Kettik Mangystau",
+  "image": "assets/images/hero-cliff.jpg",
+  "telephone": "+77010121940",
+  "email": "info@kettikmangystau.taplink.ws",
+  "url": "https://kettikmangystau.taplink.ws",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Актау",
+    "addressCountry": "KZ"
+  },
+  "sameAs": [
+    "https://www.instagram.com/kettik_mangystau/"
+  ],
+  "areaServed": "Мангистауская область"
+}
+</script>
 </head>
 <body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
 
 <!-- HEADER -->
 <header class="header" id="header">
   <div class="container header__inner">
-    <a href="#hero" class="logo" aria-label="GOLDEN — на главную">
-      <svg class="logo__ring" viewBox="0 0 100 100" width="56" height="56" aria-hidden="true">
-        <circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="1.2"/>
-        <circle cx="50" cy="50" r="41" fill="none" stroke="currentColor" stroke-width="0.6"/>
-        <path id="logoCircleTop" d="M 20,50 A 30,30 0 0 1 80,50" fill="none"/>
-        <path id="logoCircleBottom" d="M 80,55 A 30,30 0 0 1 20,55" fill="none"/>
-        <text font-size="7.2" letter-spacing="1.5" fill="currentColor" font-family="'Cormorant Garamond', serif">
-          <textPath href="#logoCircleTop" startOffset="50%" text-anchor="middle">GOLDEN</textPath>
-        </text>
-        <text font-size="5" letter-spacing="2" fill="currentColor" font-family="'Montserrat', sans-serif">
-          <textPath href="#logoCircleBottom" startOffset="50%" text-anchor="middle">RESTAURANT</textPath>
-        </text>
-        <g transform="translate(50,48)" stroke="currentColor" stroke-width="1" fill="none" stroke-linecap="round">
-          <line x1="-7" y1="-8" x2="-7" y2="8"/>
-          <line x1="-9" y1="-8" x2="-9" y2="-2"/>
-          <line x1="-5" y1="-8" x2="-5" y2="-2"/>
-          <path d="M -9,-2 Q -7,0 -5,-2"/>
-          <line x1="7" y1="-8" x2="7" y2="8"/>
-          <path d="M 5,-8 Q 5,-3 7,-2 Q 9,-3 9,-8"/>
-        </g>
-      </svg>
+    <a href="index.html" class="logo" aria-label="Kettik Mangystau — на главную">
+      <span class="logo__badge">
+        <svg viewBox="0 0 100 100" fill="none">
+          <path d="M20 62 L33 40 L42 54 L50 32 L58 54 L67 40 L80 62 Z" fill="#fff"/>
+          <rect x="18" y="62" width="64" height="4" rx="2" fill="#fff"/>
+        </svg>
+      </span>
+      <span class="logo__text">
+        <b>KETTIK</b>
+        <span>MANGYSTAU</span>
+      </span>
     </a>
 
     <nav class="nav" id="nav">
       <a href="#hero" class="nav__link is-active">ГЛАВНАЯ</a>
-      <a href="#menu" class="nav__link">МЕНЮ</a>
-      <a href="#delivery" class="nav__link">ДОСТАВКА</a>
-      <a href="#about" class="nav__link">О НАС</a>
+      <a href="tours.html" class="nav__link">ТУРЫ</a>
+      <a href="#destinations" class="nav__link">НАПРАВЛЕНИЯ</a>
       <a href="#reviews" class="nav__link">ОТЗЫВЫ</a>
+      <a href="#about" class="nav__link">О НАС</a>
       <a href="#contacts" class="nav__link">КОНТАКТЫ</a>
     </nav>
 
-    <button class="btn btn--gold header__cta" id="bookBtn" data-open-book type="button">ЗАБРОНИРОВАТЬ СТОЛ</button>
-
-    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="header__actions">
+      <a class="social-mini hidden-mobile" href="https://wa.me/77010121940" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+      </a>
+      <a class="social-mini hidden-mobile" href="https://t.me/kettik_mangystau" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 20c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.4-.9.4l.3-4.7L18 8.1c.4-.4-.1-.6-.6-.2L7 14.6l-4.6-1.4c-1-.3-1-1 .2-1.5L20.5 3.4c.8-.3 1.6.2 1.4.9z"/></svg>
+      </a>
+      <a class="social-mini hidden-mobile" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+      </a>
+      <button class="btn btn-primary" data-open-modal>
+        <span>ЗАБРОНИРОВАТЬ ТУР</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
 <!-- HERO -->
 <section class="hero" id="hero">
   <div class="hero__bg">
-    <img src="assets/images/hero-bg.jpg" alt="Интерьер ресторана Golden" loading="eager">
-    <div class="hero__overlay"></div>
+    <img src="assets/images/hero-cliff.jpg" alt="Скалы и Каспийское море на закате в Мангистау" fetchpriority="high">
   </div>
-  <div class="container hero__inner reveal">
-    <h1 class="hero__title">GOLDEN</h1>
-    <p class="hero__subtitle">— место, где<br>встречаются кухни мира</p>
+  <div class="container hero__inner">
+    <div class="hero__grid">
+      <div class="hero__col">
+        <p class="hero__eyebrow"><b>KETTIK MANGYSTAU</b> TOURS</p>
+        <h1 class="hero__title">ТУРЫ ПО<br><span class="accent">МАНГИСТАУ</span></h1>
+        <p class="hero__slogan">Откройте магию края вместе с нами!</p>
+        <p class="hero__desc">Погрузитесь в незабываемые путешествия по самым красивым местам Мангистау вместе с нами.</p>
 
-    <ul class="hero__info">
-      <li>
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.4-7-11.5A7 7 0 0 1 19 9.5C19 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
-        <span>г. Жанаозен, 5-54/1</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-        <span>Ежедневно: 08:00 – 00:00</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 20l-1.4-1.3C5.8 14.5 3 12 3 8.9 3 6.4 5 4.5 7.4 4.5c1.4 0 2.7.6 3.6 1.7A5 5 0 0 1 14.6 4.5C17 4.5 19 6.4 19 8.9c0 3.1-2.8 5.6-7.6 9.8L12 20z"/></svg>
-        <span>Тапсырыс және де өзге сұрақтар бойынша</span>
-      </li>
-    </ul>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 16V8a2 2 0 0 1 2-2h9l4 4v6a1 1 0 0 1-1 1h-1"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/><path d="M9 17.5h4"/></svg>
+            <b>ТУРЫ<br>КАЖДЫЙ ДЕНЬ</b>
+          </div>
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3c-2.5 2.5-2.5 15.5 0 18"/></svg>
+            <b>ГИДЫ<br>НА 3 ЯЗЫКАХ</b>
+          </div>
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19c0-3.3 2.9-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17" cy="8.5" r="2.4"/><path d="M16 13.6c2.6.4 4.5 2.2 4.5 4.6"/></svg>
+            <b>75.000+<br>ТУРИСТОВ</b>
+          </div>
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+            <b>ВЫЕЗД<br>ИЗ АКТАУ</b>
+          </div>
+        </div>
 
-    <a class="btn btn--outline-gold hero__whatsapp" id="heroWhatsapp" href="https://wa.me/77067303000" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.79.47 3.47 1.29 4.92L2 22l5.32-1.39a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C22 6.45 17.5 2 12.04 2zm5.8 14.05c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.03.14-3.32-.7-2.8-1.05-4.6-3.87-4.74-4.05-.14-.18-1.14-1.5-1.14-2.87 0-1.37.72-2.04.97-2.3.24-.28.53-.34.71-.34h.5c.16 0 .38-.06.59.45.24.57.8 1.97.87 2.11.07.14.11.3.02.48-.08.18-.13.29-.26.44-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.15.28.68 1.13 1.47 1.83 1.01.9 1.86 1.18 2.14 1.31.28.13.44.11.6-.07.16-.18.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.55.73 1.82.86.26.13.44.2.5.31.07.13.07.68-.17 1.36z"/></svg>
-      <span>+7 706 730 30 00</span>
-    </a>
-  </div>
-  <div class="hero__scroll" aria-hidden="true"></div>
-</section>
-
-<!-- FEATURES -->
-<section class="features">
-  <div class="container features__grid">
-    <div class="feature reveal">
-      <svg class="feature__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><circle cx="24" cy="24" r="19"/><path d="M24 14v10l7 4"/><path d="M24 6v3M24 39v3M42 24h-3M9 24H6"/></svg>
-      <h3>БЫСТРОЕ ОБСЛУЖИВАНИЕ</h3>
-      <p>Мы ценим ваше время<br>и всегда рады вам</p>
-    </div>
-    <div class="feature reveal">
-      <svg class="feature__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M12 40V22a12 12 0 0 1 24 0v18"/><path d="M8 40h32"/><path d="M18 40V28M24 40V26M30 40V28"/></svg>
-      <h3>АТМОСФЕРА</h3>
-      <p>Уютная атмосфера<br>для любых встреч</p>
-    </div>
-    <div class="feature reveal">
-      <svg class="feature__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><rect x="8" y="10" width="32" height="24" rx="2"/><path d="M8 18h32M17 10v8M31 10v8"/></svg>
-      <h3>РАЗНООБРАЗНОЕ МЕНЮ</h3>
-      <p>Более сотни блюд<br>на любой вкус</p>
-    </div>
-    <div class="feature reveal">
-      <svg class="feature__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1"><path d="M24 6l4 12h12l-10 8 4 12-10-8-10 8 4-12-10-8h12z"/></svg>
-      <h3>КАЧЕСТВЕННЫЕ ПРОДУКТЫ</h3>
-      <p>Только свежие<br>и качественные продукты</p>
-    </div>
-  </div>
-</section>
-
-<!-- HITS / MENU PREVIEW -->
-<section class="hits" id="menu">
-  <div class="container hits__inner">
-    <div class="hits__text reveal">
-      <h2 class="section-title section-title--dark">ПОПРОБУЙТЕ<br>НАШИ ХИТЫ</h2>
-      <p class="hits__subtitle">Сочетание вкусов, которые<br>вы не забудете никогда</p>
-      <a href="menu.html" class="btn btn--dark">СМОТРЕТЬ МЕНЮ</a>
-    </div>
-
-    <div class="hits__gallery reveal">
-      <button class="gallery-nav gallery-nav--prev" id="hitsPrev" aria-label="Предыдущее блюдо">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
-      </button>
-
-      <div class="hits__track" id="hitsTrack">
-        <figure class="hits__item"><img src="assets/images/dish-1.jpg" alt="Лапша с овощами по-азиатски" loading="lazy"></figure>
-        <figure class="hits__item"><img src="assets/images/dish-2.jpg" alt="Свежий овощной салат"loading="lazy"></figure>
-        <figure class="hits__item"><img src="assets/images/dish-3.jpg" alt="Горячее блюдо с рисом"loading="lazy"></figure>
+        <div class="hero__cta">
+          <button class="btn btn-primary" data-open-modal>
+            <span>ПОДОБРАТЬ ТУР</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
       </div>
 
-      <button class="gallery-nav gallery-nav--next" id="hitsNext" aria-label="Следующее блюдо">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg>
-      </button>
+      <div class="hero__col hero__badge">
+        <div class="hero__badge-ring">
+          <div class="badge-inner">
+            <svg viewBox="0 0 100 100" fill="none">
+              <path d="M20 62 L33 40 L42 54 L50 32 L58 54 L67 40 L80 62 Z" fill="#fff"/>
+              <rect x="18" y="62" width="64" height="4" rx="2" fill="#fff"/>
+            </svg>
+            <b>KETTIK</b>
+            <span>MANGYSTAU</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section section-dark" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow-line">Наши преимущества</p>
+      <h2 class="section-title">Почему путешествуют с нами?</h2>
+      <div class="section-rule"></div>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-card__num">01</div>
+        <div class="why-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.2-5.4 3.2 1.3-6-4.6-4.1 6.1-.6z"/></svg>
+        </div>
+        <h3>Опыт и надежность</h3>
+        <p>Более 75.000 довольных туристов</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-card__num">02</div>
+        <div class="why-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v6c0 4.6-3 8.4-7 9-4-.6-7-4.4-7-9V6z"/></svg>
+        </div>
+        <h3>Безопасность</h3>
+        <p>Все туры проверены и безопасны</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <div class="why-card__num">03</div>
+        <div class="why-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg>
+        </div>
+        <h3>Профессиональные гиды</h3>
+        <p>Гиды на 3 языках: казахский, русский, английский</p>
+      </div>
+      <div class="why-card reveal reveal-delay-4">
+        <div class="why-card__num">04</div>
+        <div class="why-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>
+        </div>
+        <h3>Туры каждый день</h3>
+        <p>Ежедневные выезды из Актау</p>
+      </div>
+      <div class="why-card reveal reveal-delay-5">
+        <div class="why-card__num">05</div>
+        <div class="why-card__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20s-7.5-4.7-7.5-10.3A4.4 4.4 0 0 1 12 6.8a4.4 4.4 0 0 1 7.5 2.9C19.5 15.3 12 20 12 20z"/></svg>
+        </div>
+        <h3>Индивидуальный подход</h3>
+        <p>Комфорт и лучшие впечатления</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR TOURS -->
+<section class="section section-alt" id="tours">
+  <div class="container">
+    <div class="section-head-row reveal">
+      <div>
+        <p class="eyebrow-line">Выбор путешественников</p>
+        <h2 class="section-title mt-0">Популярные туры</h2>
+      </div>
+      <a href="tours.html" class="link-arrow">СМОТРЕТЬ ВСЕ ТУРЫ
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="tours-grid">
+      <article class="tour-card reveal reveal-delay-1">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">ХИТ</span>
+          <img src="assets/images/jeep-1.jpg" alt="Джип-тур по Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Джип-туры по Мангистау</h3>
+          <p>Незабываемые приключения по самым красивым местам Мангистау этой осенью.</p>
+          <div class="tour-card__price">от <b class="red">35 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+
+      <article class="tour-card reveal reveal-delay-2">
+        <div class="tour-card__media">
+          <img src="assets/images/canyon-1.jpg" alt="Каньоны Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Туры по Мангистау</h3>
+          <p>Лучшие маршруты и локации для вашего путешествия по краю.</p>
+          <div class="tour-card__price">от <b>20 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+
+      <article class="tour-card reveal reveal-delay-3">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">LITE</span>
+          <img src="assets/images/beach-1.jpg" alt="Laguna Fest Lite на побережье Каспия" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest Lite</h3>
+          <p>Подробности и программа одного из самых популярных туров сезона.</p>
+          <div class="tour-card__price">от <b>25 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+
+      <article class="tour-card reveal reveal-delay-4">
+        <div class="tour-card__media">
+          <img src="assets/images/sunset-1.jpg" alt="Закат на Каспийском море Laguna Fest" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest</h3>
+          <p>Полная программа фестиваля с ночевкой и развлечениями на побережье.</p>
+          <div class="tour-card__price">от <b>45 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+
+      <article class="tour-card reveal reveal-delay-5">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">SAFARI</span>
+          <img src="assets/images/safari-1.jpg" alt="Safari тур по диким местам Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Safari Tour Mangystau</h3>
+          <p>Экстремальное сафари по диким местам Мангистау.</p>
+          <div class="tour-card__price">от <b>40 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="swipe-row">
+      <article class="tour-card">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">ХИТ</span>
+          <img src="assets/images/jeep-1.jpg" alt="Джип-тур по Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Джип-туры по Мангистау</h3>
+          <p>Незабываемые приключения по самым красивым местам Мангистау этой осенью.</p>
+          <div class="tour-card__price">от <b class="red">35 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+      <article class="tour-card">
+        <div class="tour-card__media">
+          <img src="assets/images/canyon-1.jpg" alt="Каньоны Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Туры по Мангистау</h3>
+          <p>Лучшие маршруты и локации для вашего путешествия по краю.</p>
+          <div class="tour-card__price">от <b>20 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+      <article class="tour-card">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">LITE</span>
+          <img src="assets/images/beach-1.jpg" alt="Laguna Fest Lite на побережье Каспия" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest Lite</h3>
+          <p>Подробности и программа одного из самых популярных туров сезона.</p>
+          <div class="tour-card__price">от <b>25 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+      <article class="tour-card">
+        <div class="tour-card__media">
+          <img src="assets/images/sunset-1.jpg" alt="Закат на Каспийском море Laguna Fest" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Laguna Fest</h3>
+          <p>Полная программа фестиваля с ночевкой и развлечениями на побережье.</p>
+          <div class="tour-card__price">от <b>45 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+      <article class="tour-card">
+        <div class="tour-card__media">
+          <span class="tour-card__tag">SAFARI</span>
+          <img src="assets/images/safari-1.jpg" alt="Safari тур по диким местам Мангистау" loading="lazy">
+        </div>
+        <div class="tour-card__body">
+          <h3>Safari Tour Mangystau</h3>
+          <p>Экстремальное сафари по диким местам Мангистау.</p>
+          <div class="tour-card__price">от <b>40 000 ₸</b></div>
+          <a href="tours.html" class="btn btn-outline">ПОДРОБНЕЕ</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section-dark" id="gallery">
+  <div class="container">
+    <div class="section-head-row reveal">
+      <div>
+        <h2 class="section-title mt-0">Откройте для себя Мангистау <span class="handwritten-accent">Красота, которая вдохновляет!</span></h2>
+      </div>
+    </div>
+
+    <div class="gallery-wrap reveal">
+      <div class="gallery-track" id="galleryTrack">
+        <div class="gallery-item" data-lightbox data-full="assets/images/rocks-1.jpg">
+          <img src="assets/images/rocks-1.jpg" alt="Меловые скалы Бозжыра" loading="lazy">
+        </div>
+        <div class="gallery-item" data-lightbox data-full="assets/images/sea-1.jpg">
+          <img src="assets/images/sea-1.jpg" alt="Бирюзовое Каспийское море" loading="lazy">
+        </div>
+        <div class="gallery-item" data-lightbox data-full="assets/images/canyon-2.jpg">
+          <img src="assets/images/canyon-2.jpg" alt="Каньоны Мангистау" loading="lazy">
+        </div>
+        <div class="gallery-item" data-lightbox data-full="assets/images/desert-1.jpg">
+          <img src="assets/images/desert-1.jpg" alt="Солончаки и пустыня Мангистау" loading="lazy">
+        </div>
+        <div class="gallery-item" data-lightbox data-full="assets/images/sunset-2.jpg">
+          <img src="assets/images/sunset-2.jpg" alt="Закат на побережье Мангистау" loading="lazy">
+        </div>
+        <div class="gallery-item" data-lightbox data-full="assets/images/rocks-2.jpg">
+          <img src="assets/images/rocks-2.jpg" alt="Скалы Мангистау" loading="lazy">
+        </div>
+      </div>
+      <div class="gallery-arrows">
+        <button class="gallery-arrow" id="galleryPrev" aria-label="Назад">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>
+        </button>
+        <button class="gallery-arrow" id="galleryNext" aria-label="Вперед">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="section section-alt" id="destinations">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow-line">Куда поехать</p>
+      <h2 class="section-title">Популярные направления</h2>
+      <div class="section-rule"></div>
+    </div>
+
+    <div class="dest-grid">
+      <a href="tours.html" class="dest-card reveal reveal-delay-1">
+        <img src="assets/images/dest-bozzhyra.jpg" alt="Бозжыра" loading="lazy">
+        <div class="dest-card__label"><span>Природное чудо</span><h3>Бозжыра</h3></div>
+      </a>
+      <a href="tours.html" class="dest-card reveal reveal-delay-2">
+        <img src="assets/images/dest-laguna.jpg" alt="Лагуна" loading="lazy">
+        <div class="dest-card__label"><span>Пляжный отдых</span><h3>Лагуна</h3></div>
+      </a>
+      <a href="tours.html" class="dest-card reveal reveal-delay-3">
+        <img src="assets/images/dest-canyon.jpg" alt="Каньоны Мангистау" loading="lazy">
+        <div class="dest-card__label"><span>Дикая природа</span><h3>Каньоны Мангистау</h3></div>
+      </a>
+      <a href="tours.html" class="dest-card reveal reveal-delay-4">
+        <img src="assets/images/dest-sea.jpg" alt="Каспийское море" loading="lazy">
+        <div class="dest-card__label"><span>Побережье</span><h3>Каспийское море</h3></div>
+      </a>
+      <a href="tours.html" class="dest-card reveal reveal-delay-5">
+        <img src="assets/images/dest-safari.jpg" alt="Safari тур" loading="lazy">
+        <div class="dest-card__label"><span>Экстрим</span><h3>Safari</h3></div>
+      </a>
+      <a href="tours.html" class="dest-card reveal">
+        <img src="assets/images/dest-jeep.jpg" alt="Джип-туры" loading="lazy">
+        <div class="dest-card__label"><span>Приключения</span><h3>Джип-туры</h3></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LAGUNA FEST -->
+<section class="section section-dark" id="laguna">
+  <div class="container">
+    <div class="laguna reveal">
+      <div class="laguna__bg"><img src="assets/images/sunset-1.jpg" alt="Laguna Fest на побережье Каспийского моря" loading="lazy"></div>
+      <div class="laguna__content">
+        <p class="laguna__eyebrow">Фирменное событие сезона</p>
+        <h2>LAGUNA<br>FEST</h2>
+        <div class="laguna__variants">
+          <span class="laguna__chip active">LAGUNA FEST LITE</span>
+          <span class="laguna__chip">LAGUNA FEST</span>
+        </div>
+        <p>Музыка, море и закат на берегу Каспия. Программа с ночевкой, локациями и развлечениями — самое яркое событие лета от Kettik Mangystau.</p>
+        <button class="btn btn-primary" data-open-modal><span>УЗНАТЬ О ПРОГРАММЕ</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS + CONTACTS -->
+<section class="section section-alt" id="reviews">
+  <div class="container">
+    <div class="reviews-layout">
+      <div>
+        <div class="section-head align-left reveal">
+          <p class="eyebrow-line">Нам доверяют</p>
+          <h2 class="section-title">Отзывы туристов</h2>
+          <div class="section-rule"></div>
+        </div>
+
+        <div class="review-slider reveal">
+          <div id="reviewTrack">
+            <div class="review-card" data-review>
+              <div class="review-card__top">
+                <img class="review-card__avatar" src="assets/images/avatar-1.jpg" alt="Айгерим Н.">
+                <div>
+                  <p class="review-card__name">Айгерим Н.</p>
+                  <div class="review-card__stars">★★★★★</div>
+                </div>
+                <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7c-3 1-5 4-5 7.5A3.5 3.5 0 0 0 7.5 18 3.5 3.5 0 0 0 11 14.5c0-1.7-1.1-3-2.7-3.4C8.7 9.6 9.9 8.4 12 7.6L9 7zm10 0c-3 1-5 4-5 7.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 0 3.5-3.5c0-1.7-1.1-3-2.7-3.4.4-1.5 1.6-2.7 3.7-3.5L19 7z"/></svg>
+              </div>
+              <p>Спасибо Kettik Mangystau за незабываемое путешествие! Все было организовано на высшем уровне. Обязательно поедем еще!</p>
+            </div>
+            <div class="review-card" data-review style="display:none;">
+              <div class="review-card__top">
+                <img class="review-card__avatar" src="assets/images/avatar-2.jpg" alt="Данияр С.">
+                <div>
+                  <p class="review-card__name">Данияр С.</p>
+                  <div class="review-card__stars">★★★★★</div>
+                </div>
+                <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7c-3 1-5 4-5 7.5A3.5 3.5 0 0 0 7.5 18 3.5 3.5 0 0 0 11 14.5c0-1.7-1.1-3-2.7-3.4C8.7 9.6 9.9 8.4 12 7.6L9 7zm10 0c-3 1-5 4-5 7.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 0 3.5-3.5c0-1.7-1.1-3-2.7-3.4.4-1.5 1.6-2.7 3.7-3.5L19 7z"/></svg>
+              </div>
+              <p>Джип-тур по Бозжыре — это космос. Гид отлично говорил по-русски и знал каждую тропинку. Рекомендую всем друзьям.</p>
+            </div>
+            <div class="review-card" data-review style="display:none;">
+              <div class="review-card__top">
+                <img class="review-card__avatar" src="assets/images/avatar-3.jpg" alt="Madina K.">
+                <div>
+                  <p class="review-card__name">Madina K.</p>
+                  <div class="review-card__stars">★★★★★</div>
+                </div>
+                <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor"><path d="M9 7c-3 1-5 4-5 7.5A3.5 3.5 0 0 0 7.5 18 3.5 3.5 0 0 0 11 14.5c0-1.7-1.1-3-2.7-3.4C8.7 9.6 9.9 8.4 12 7.6L9 7zm10 0c-3 1-5 4-5 7.5a3.5 3.5 0 0 0 3.5 3.5 3.5 3.5 0 0 0 3.5-3.5c0-1.7-1.1-3-2.7-3.4.4-1.5 1.6-2.7 3.7-3.5L19 7z"/></svg>
+              </div>
+              <p>Laguna Fest — лучший фестиваль на Каспии! Организация, локации, закат — все на высоте. Спасибо команде Kettik!</p>
+            </div>
+          </div>
+          <div class="review-dots" id="reviewDots">
+            <button class="active" data-dot="0" aria-label="Отзыв 1"></button>
+            <button data-dot="1" aria-label="Отзыв 2"></button>
+            <button data-dot="2" aria-label="Отзыв 3"></button>
+          </div>
+        </div>
+      </div>
+
+      <div id="contacts">
+        <div class="section-head align-left reveal">
+          <p class="eyebrow-line">На связи</p>
+          <h2 class="section-title">Свяжитесь с нами</h2>
+          <div class="section-rule"></div>
+        </div>
+        <div class="contact-card reveal">
+          <h3>Контакты</h3>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-1 1-2 2-2h2l2 4-2 2c1 3 3 5 6 6l2-2 4 2v2c0 1-1 2-2 2-8 0-14-6-14-14z"/></svg>
+            <a href="tel:+77010121940">+7 701 012 1940</a>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+            <a href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">@kettik_mangystau</a>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 3 2 10.5l6.5 2.5L11 20l3-5 6-11 1 -1z"/></svg>
+            <a href="https://t.me/kettik_mangystau" target="_blank" rel="noopener">Kettik Mangystau</a>
+          </div>
+          <div class="contact-row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15.5 0 18M12 3c-2.5 2.5-2.5 15.5 0 18"/></svg>
+            <a href="https://kettikmangystau.taplink.ws" target="_blank" rel="noopener">kettikmangystau.taplink.ws</a>
+          </div>
+
+          <div class="contact-map">
+            <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice">
+              <rect width="400" height="220" fill="#0c0d0f"/>
+              <path d="M0 60 Q100 40 200 70 T400 50" stroke="#26282c" stroke-width="2" fill="none"/>
+              <path d="M0 150 Q120 120 220 150 T400 130" stroke="#26282c" stroke-width="2" fill="none"/>
+              <path d="M40 0 Q60 100 40 220" stroke="#26282c" stroke-width="1.5" fill="none"/>
+              <path d="M330 0 Q300 110 340 220" stroke="#26282c" stroke-width="1.5" fill="none"/>
+              <path d="M0 0 Q200 90 400 20" stroke="#3a1210" stroke-width="2" fill="none" opacity="0.6"/>
+            </svg>
+            <div class="contact-map__pin">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22s-7-6.2-7-11.5A7 7 0 0 1 19 10.5C19 15.8 12 22 12 22z"/><circle cx="12" cy="10" r="2.6" fill="#08090B"/></svg>
+              <span>АКТАУ</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- INSTAGRAM -->
-<section class="instagram" id="delivery">
+<section class="section section-dark" id="instagram">
   <div class="container">
-    <h2 class="section-title reveal">МЫ В INSTAGRAM</h2>
-    <p class="instagram__subtitle reveal">Следите за нашими новинками и атмосферой в нашем ресторане</p>
+    <div class="section-head reveal">
+      <p class="eyebrow-line">@kettik_mangystau</p>
+      <h2 class="section-title">Следуйте за нами</h2>
+      <div class="section-rule"></div>
+    </div>
 
-    <div class="instagram__grid reveal">
-      <a class="instagram__item" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">
-        <img src="assets/images/ig-1.jpg" alt="Golden Restaurant в Instagram" loading="lazy">
-        <span class="instagram__badge">+40°</span>
-        <svg class="instagram__play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <div class="insta-grid">
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/jeep-2.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
       </a>
-      <a class="instagram__item" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">
-        <img src="assets/images/ig-2.jpg" alt="Атмосфера ресторана Golden" loading="lazy">
-        <svg class="instagram__play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/rocks-1.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
       </a>
-      <a class="instagram__item" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">
-        <img src="assets/images/ig-3.jpg" alt="Блюда ресторана Golden" loading="lazy">
-        <svg class="instagram__play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/beach-2.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
       </a>
-      <a class="instagram__item" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">
-        <img src="assets/images/ig-4.jpg" alt="Команда ресторана Golden" loading="lazy">
-        <svg class="instagram__play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/canyon-2.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
       </a>
-      <a class="instagram__item" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">
-        <img src="assets/images/ig-5.jpg" alt="Гости ресторана Golden" loading="lazy">
-        <svg class="instagram__play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/sea-2.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
+      </a>
+      <a class="insta-item reveal" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">
+        <img src="assets/images/desert-1.jpg" alt="Instagram Kettik Mangystau" loading="lazy">
+        <div class="insta-item__overlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg><span>VIEW</span></div>
       </a>
     </div>
 
-    <a class="btn btn--outline-gold instagram__cta reveal" href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener">ПЕРЕЙТИ В INSTAGRAM</a>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="about" id="about">
-  <div class="container about__inner">
-    <div class="about__media reveal">
-      <img src="assets/images/about.jpg" alt="Вход в ресторан Golden" loading="lazy">
-    </div>
-    <div class="about__text reveal">
-      <h2 class="section-title section-title--dark">О НАС</h2>
-      <p>Golden — это не просто ресторан, это место, где соединяются вкусы разных стран и культур. Мы создали уютное пространство для того, чтобы вы могли наслаждаться любимыми блюдами, проводить время с близкими и открывать для себя новые гастрономические впечатления.</p>
-
-      <ul class="about__perks">
-        <li>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M8 32c2-8 6-12 12-12s10 4 12 12"/><circle cx="20" cy="12" r="6"/></svg>
-          <span>УЮТНАЯ<br>АТМОСФЕРА</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 6l3.6 9.4L34 17l-8 6.6L28.4 34 20 27.8 11.6 34 14 23.6 6 17l10.4-1.6z"/></svg>
-          <span>ЛУЧШИЕ<br>ИНГРЕДИЕНТЫ</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 8c-5 0-8 4-8 8 0 3 1.5 4.6 2.5 6.6.7 1.4 1 2.6 1 4.4h9c0-1.8.3-3 1-4.4C26.5 20.6 28 19 28 16c0-4-3-8-8-8z"/><path d="M16 30h8M17 33h6"/></svg>
-          <span>ПРОФЕССИОНАЛЬНЫЕ<br>ПОВАРА</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 33S6 24 6 15a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9-14 18-14 18z"/></svg>
-          <span>ЛЮБОВЬ<br>К ДЕЛУ</span>
-        </li>
-      </ul>
+    <div class="insta-cta reveal">
+      <a class="link-arrow" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">ОТКРЫТЬ INSTAGRAM
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- REVIEWS -->
-<section class="reviews" id="reviews">
-  <div class="container">
-    <h2 class="section-title reveal">ОТЗЫВЫ ГОСТЕЙ</h2>
-
-    <div class="reviews__row">
-      <button class="gallery-nav gallery-nav--prev" id="reviewsPrev" aria-label="Предыдущий отзыв">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg>
-      </button>
-
-      <div class="reviews__track" id="reviewsTrack">
-        <article class="review-card reveal">
-          <div class="review-card__stars">★★★★★</div>
-          <p>Отличное место! Вкусная еда, приятная атмосфера и вежливый персонал. Обязательно вернусь ещё!</p>
-          <div class="review-card__author">
-            <img src="assets/images/avatar-3.jpg" alt="Айгуль">
-            <span>Айгуль</span>
-          </div>
-        </article>
-        <article class="review-card reveal">
-          <div class="review-card__stars">★★★★★</div>
-          <p>Очень уютно и красиво. Блюда свежие и вкусные. Особенно понравился Том Ям!</p>
-          <div class="review-card__author">
-            <img src="assets/images/avatar-2.jpg" alt="Данияр">
-            <span>Данияр</span>
-          </div>
-        </article>
-        <article class="review-card reveal">
-          <div class="review-card__stars">★★★★★</div>
-          <p>Праздновали день рождения, всё было на высшем уровне. Спасибо команде Golden!</p>
-          <div class="review-card__author">
-            <img src="assets/images/avatar-1.jpg" alt="Мадина">
-            <span>Мадина</span>
-          </div>
-        </article>
-      </div>
-
-      <button class="gallery-nav gallery-nav--next" id="reviewsNext" aria-label="Следующий отзыв">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg>
+<!-- FINAL CTA -->
+<section class="final-cta" id="about">
+  <div class="final-cta__bg"><img src="assets/images/hero-2.jpg" alt="Джип на закате в Мангистау" loading="lazy"></div>
+  <div class="container final-cta__inner">
+    <div>
+      <h2>ПУТЕШЕСТВУЙТЕ.<br>ОТКРЫВАЙТЕ.<br>ВДОХНОВЛЯЙТЕСЬ.</h2>
+      <p>Kettik Mangystau — ваш проводник в мир приключений.</p>
+      <button class="btn btn-primary" data-open-modal>
+        <span>ЗАБРОНИРОВАТЬ ТУР</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </button>
     </div>
+    <svg class="final-cta__outline hidden-mobile" viewBox="0 0 200 200" fill="none" stroke="#E10600" stroke-width="1.5">
+      <path d="M40 170 L55 120 L70 140 L85 90 L100 130 L115 70 L130 110 L150 60 L165 100 L160 170 Z"/>
+      <text x="100" y="190" fill="#E10600" font-family="Oswald, sans-serif" font-size="11" text-anchor="middle" letter-spacing="2" stroke="none">МАНГИСТАУ ЖДЕТ ВАС</text>
+    </svg>
   </div>
 </section>
 
-<!-- FOOTER / CONTACTS -->
-<footer class="footer" id="contacts">
-  <div class="container footer__inner">
-    <div class="footer__contacts">
-      <h2 class="section-title">КОНТАКТЫ</h2>
-      <ul class="footer__list">
-        <li>
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-6.4-7-11.5A7 7 0 0 1 19 9.5C19 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
-          <span>г. Жанаозен, 5-54/1</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
-          <span>Ежедневно: 08:00 – 00:00</span>
-        </li>
-        <li>
-          <a href="tel:+77067303000" class="footer__phone">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5c0 8.3 6.7 15 15 15l3-4-6-3-2 2c-2.4-1.2-4.8-3.6-6-6l2-2-3-6z"/></svg>
-            <span>+7 706 730 30 00</span>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="logo">
+          <span class="logo__badge" style="width:44px;height:44px;">
+            <svg viewBox="0 0 100 100" fill="none" width="28" height="28">
+              <path d="M20 62 L33 40 L42 54 L50 32 L58 54 L67 40 L80 62 Z" fill="#fff"/>
+              <rect x="18" y="62" width="64" height="4" rx="2" fill="#fff"/>
+            </svg>
+          </span>
+          <span class="logo__text"><b>KETTIK</b><span>MANGYSTAU</span></span>
+        </a>
+        <p>Туры по Мангистау из Актау. Джип-туры, Safari, Laguna Fest и лучшие природные достопримечательности края.</p>
+        <div class="footer__social">
+          <a class="social-mini" href="https://wa.me/77010121940" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
           </a>
-        </li>
-      </ul>
-
-      <div class="footer__social">
-        <span>Мы в соцсетях:</span>
-        <div class="footer__social-icons">
-          <a href="https://instagram.com/golden_meiramkhana" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <a class="social-mini" href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
           </a>
-          <a href="https://wa.me/77067303000" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.79.47 3.47 1.29 4.92L2 22l5.32-1.39a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.9-4.45 9.9-9.91C22 6.45 17.5 2 12.04 2zm5.8 14.05c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.03.14-3.32-.7-2.8-1.05-4.6-3.87-4.74-4.05-.14-.18-1.14-1.5-1.14-2.87 0-1.37.72-2.04.97-2.3.24-.28.53-.34.71-.34h.5c.16 0 .38-.06.59.45.24.57.8 1.97.87 2.11.07.14.11.3.02.48-.08.18-.13.29-.26.44-.13.16-.28.35-.4.47-.13.13-.27.28-.12.55.15.28.68 1.13 1.47 1.83 1.01.9 1.86 1.18 2.14 1.31.28.13.44.11.6-.07.16-.18.68-.79.86-1.06.18-.28.36-.23.6-.14.24.09 1.55.73 1.82.86.26.13.44.2.5.31.07.13.07.68-.17 1.36z"/></svg>
+          <a class="social-mini" href="https://t.me/kettik_mangystau" target="_blank" rel="noopener" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 20c-.2 1-.9 1.3-1.7.8l-4.7-3.5-2.3 2.2c-.2.2-.5.4-.9.4l.3-4.7L18 8.1c.4-.4-.1-.6-.6-.2L7 14.6l-4.6-1.4c-1-.3-1-1 .2-1.5L20.5 3.4c.8-.3 1.6.2 1.4.9z"/></svg>
           </a>
         </div>
       </div>
+      <div class="footer__col">
+        <h4>Навигация</h4>
+        <a href="#hero">Главная</a>
+        <a href="tours.html">Туры</a>
+        <a href="#destinations">Направления</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#about">О нас</a>
+      </div>
+      <div class="footer__col">
+        <h4>Контакты</h4>
+        <a href="tel:+77010121940">+7 701 012 1940</a>
+        <a href="https://www.instagram.com/kettik_mangystau/" target="_blank" rel="noopener">@kettik_mangystau</a>
+        <a href="#contacts">Актау, Казахстан</a>
+      </div>
     </div>
-
-    <a class="footer__map" id="mapLink" href="https://maps.google.com/?q=43.345,52.87" target="_blank" rel="noopener" aria-label="Открыть карту с расположением ресторана Golden">
-      <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
-        <rect width="600" height="400" fill="#101c15"/>
-        <g stroke="#22352a" stroke-width="1">
-          <path d="M0 60 H600 M0 140 H600 M0 230 H600 M0 320 H600"/>
-          <path d="M70 0 V400 M170 0 V400 M280 0 V400 M380 0 V400 M480 0 V400 M560 0 V400"/>
-        </g>
-        <g stroke="#3a4d3f" stroke-width="2.4" fill="none" opacity=".8">
-          <path d="M0 90 C150 70,250 130,320 110 S520 60,600 95"/>
-          <path d="M0 260 C120 300,260 210,340 250 S500 300,600 270"/>
-          <path d="M120 0 C90 90,140 180,110 260 S150 360,130 400"/>
-          <path d="M420 0 C450 80,400 160,440 240 S410 340,430 400"/>
-        </g>
-        <g opacity=".5" fill="#2b3f31">
-          <rect x="40" y="180" width="46" height="34" rx="2"/>
-          <rect x="460" y="120" width="60" height="42" rx="2"/>
-          <rect x="230" y="280" width="50" height="36" rx="2"/>
-          <rect x="360" y="40" width="40" height="30" rx="2"/>
-        </g>
-        <g transform="translate(300,190)">
-          <ellipse cx="0" cy="34" rx="22" ry="7" fill="#000" opacity=".35"/>
-          <path d="M0 -34c-15 0-27 12-27 27 0 20 27 41 27 41s27-21 27-41c0-15-12-27-27-27z" fill="#cda05e"/>
-          <circle cx="0" cy="-7" r="10" fill="#101c15"/>
-        </g>
-      </svg>
-      <span class="footer__map-label">5-й микрорайон, 54/1<br>г. Жанаозен</span>
-    </a>
-  </div>
-
-  <div class="footer__bottom">
-    <p>© 2024 Golden Restaurant. Все права защищены.</p>
+    <div class="footer__bottom">
+      <p>© 2026 Kettik Mangystau. Все права защищены.</p>
+      <p>Сделано с <span class="heart">♥</span> в Мангистау.</p>
+    </div>
   </div>
 </footer>
 
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/77010121940?text=Здравствуйте!%20Хочу%20узнать%20подробнее%20о%20турах%20по%20Мангистау." target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.44 1.32 4.94L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.36-.5.06-1.02.24-3.4-.71-2.86-1.14-4.7-4.02-4.84-4.21-.14-.19-1.15-1.53-1.15-2.92 0-1.38.73-2.06.98-2.34.25-.28.55-.35.74-.35h.53c.17 0 .4-.06.62.48.24.58.8 2 .87 2.14.07.14.12.31.02.5-.1.19-.15.31-.3.48-.14.17-.3.38-.44.51-.14.14-.29.29-.13.57.17.28.75 1.24 1.61 2.01 1.11.99 2.04 1.29 2.32 1.44.28.14.44.12.6-.07.17-.19.72-.83.91-1.11.19-.28.38-.24.63-.14.26.1 1.65.78 1.93.92.28.14.47.21.53.33.07.12.07.68-.17 1.36z"/></svg>
+  <span>Забронировать тур</span>
+</a>
+
 <!-- BOOKING MODAL -->
-<div class="modal" id="bookModal" aria-hidden="true">
-  <div class="modal__backdrop" data-close></div>
-  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
-    <button class="modal__close" data-close aria-label="Закрыть">&times;</button>
-    <h3 id="bookModalTitle">Забронировать стол</h3>
-    <p class="modal__hint">Оставьте заявку — мы свяжемся с вами для подтверждения бронирования.</p>
-    <form id="bookForm" class="modal__form">
-      <label>Ваше имя
-        <input type="text" name="name" required placeholder="Имя">
-      </label>
-      <label>Телефон
-        <input type="tel" name="phone" required placeholder="+7 ___ ___ __ __">
-      </label>
-      <label>Количество гостей
-        <input type="number" name="guests" min="1" max="30" value="2" required>
-      </label>
-      <label>Дата и время
-        <input type="datetime-local" name="datetime" required>
-      </label>
-      <button type="submit" class="btn btn--gold modal__submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal__close" id="modalClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <form class="booking-form" id="bookingForm">
+      <h3>Забронировать тур</h3>
+      <p class="modal-sub">Заполните форму — мы свяжемся с вами в WhatsApp.</p>
+
+      <div class="form-group">
+        <label for="bName">Имя</label>
+        <input type="text" id="bName" name="name" required placeholder="Ваше имя">
+      </div>
+      <div class="form-group">
+        <label for="bPhone">Телефон</label>
+        <input type="tel" id="bPhone" name="phone" required placeholder="+7 700 000 0000">
+      </div>
+      <div class="form-group">
+        <label for="bTour">Выберите тур</label>
+        <select id="bTour" name="tour">
+          <option>Джип-туры по Мангистау</option>
+          <option>Туры по Мангистау</option>
+          <option>Laguna Fest Lite</option>
+          <option>Laguna Fest</option>
+          <option>Safari Tour Mangystau</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="bDate">Дата</label>
+          <input type="date" id="bDate" name="date">
+        </div>
+        <div class="form-group">
+          <label for="bPeople">Кол-во человек</label>
+          <input type="number" id="bPeople" name="people" min="1" value="2">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="bComment">Комментарий</label>
+        <textarea id="bComment" name="comment" placeholder="Дополнительные пожелания"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary"><span>ОТПРАВИТЬ ЗАЯВКУ</span></button>
     </form>
+
+    <div class="form-success" id="formSuccess">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+      <h4>Заявка отправлена!</h4>
+      <p>Спасибо! Мы получили вашу заявку. Скоро свяжемся с вами.</p>
+    </div>
   </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lightbox__nav lightbox__prev" id="lightboxPrev" aria-label="Назад"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <img id="lightboxImg" src="" alt="">
+  <button class="lightbox__nav lightbox__next" id="lightboxNext" aria-label="Вперед"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 
 <script src="js/script.js"></script>
